@@ -374,6 +374,7 @@ button {
   transform-origin: left center;
   transition: transform 0.8s var(--ease-editorial);
 }
+
 .draw-line.is-visible {
   transform: scaleX(1);
 }

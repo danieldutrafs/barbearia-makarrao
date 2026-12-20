@@ -1,6 +1,0 @@
-{
-  "name": "Barbearia Makarrão",
-  "description": "Barbearia Makarrão em Porto Alegre - RS. Cortes, barba completa, planos mensais e curso profissional de barbeiro com certificado.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
